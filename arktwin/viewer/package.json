@@ -29,7 +29,7 @@
     "@mui/icons-material": "9.1.1",
     "@mui/material": "9.1.1",
     "@mui/x-date-pickers": "9.5.0",
-    "@react-three/drei": "10.7.7",
+    "@react-three/drei": "10.7.9",
     "@react-three/fiber": "9.6.1",
     "material-react-table": "3.2.1",
     "react": "19.2.7",
